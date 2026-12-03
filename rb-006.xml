@@ -5,7 +5,7 @@
 <link>https://risky.biz/</link>
 <description>Hela katalogen, äldsta avsnittet först.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 15:19:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 06:47:24 +0000</lastBuildDate>
 <itunes:author>Risky Business Media</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 <item>
@@ -455,6 +455,13 @@
 <guid isPermaLink="true">https://risky.biz/RB861/</guid>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB861.mp3" length="0" type="audio/mpeg"/>
+</item>
+<item>
+<title>Risky Business #862 -- I love the smell of ARTEX in the morning</title>
+<link>https://risky.biz/RB862/</link>
+<guid isPermaLink="true">https://risky.biz/RB862/</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB862.mp3" length="0" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
