@@ -5,7 +5,7 @@
 <link>https://risky.biz/</link>
 <description>Hela katalogen, äldsta avsnittet först.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 21:53:40 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 16:56:39 +0000</lastBuildDate>
 <itunes:author>Risky Business Media</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 <item>
@@ -469,6 +469,13 @@
 <guid isPermaLink="true">https://risky.biz/RB863/</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB863.mp3" length="0" type="audio/mpeg"/>
+</item>
+<item>
+<title>Risky Business #864 -- IIS had a bad week</title>
+<link>https://risky.biz/RB864/</link>
+<guid isPermaLink="true">https://risky.biz/RB864/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB864.mp3" length="0" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
