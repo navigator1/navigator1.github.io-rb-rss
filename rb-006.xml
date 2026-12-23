@@ -5,7 +5,7 @@
 <link>https://risky.biz/</link>
 <description>Hela katalogen, äldsta avsnittet först.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 11:45:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:28:22 +0000</lastBuildDate>
 <itunes:author>Risky Business Media</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 <item>
@@ -483,6 +483,13 @@
 <guid isPermaLink="true">https://risky.biz/SOAPBOX114/</guid>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <enclosure url="https://dts.podtrac.com/redirect.mp3/media3.risky.biz/SOAPBOX114.mp3" length="0" type="audio/mpeg"/>
+</item>
+<item>
+<title>How the World Got Owned: The 1990s, Part Two</title>
+<link>https://risky.biz/HTWGO03/</link>
+<guid isPermaLink="true">https://risky.biz/HTWGO03/</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/media3.risky.biz/HTWGO03.mp3" length="0" type="audio/mpeg"/>
 </item>
 </channel>
 </rss>
